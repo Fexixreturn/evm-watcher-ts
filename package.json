@@ -1,0 +1,19 @@
+{
+  "name": "evm-watcher-ts",
+  "version": "1.0.0",
+  "description": "Read-only Ethereum on-chain reader in TypeScript + Node.js (ethers v6): ERC-20, balances, Transfer events, gas",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^26.0.0",
+    "ethers": "^6.17.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
